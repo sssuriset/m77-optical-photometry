@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+# Jointly acquired observations: track only after permission to redistribute.
+data/**/*.fits
+data/photometry.csv

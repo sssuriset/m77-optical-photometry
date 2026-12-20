@@ -1,0 +1,15 @@
+test_export_derived_values (test_analysis.TestAnalysis.test_export_derived_values) ... ok
+test_fwhm_reproduction (test_analysis.TestAnalysis.test_fwhm_reproduction) ... WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 61337.085544 from DATE-OBS.
+Set MJD-END to 61337.088113 from DATE-END'. [astropy.wcs.wcs]
+ok
+test_instrumental_magnitude_formula (test_analysis.TestAnalysis.test_instrumental_magnitude_formula) ... ok
+test_known_aperture_signal (test_analysis.TestAnalysis.test_known_aperture_signal) ... ok
+test_nominal_aperture_diagnostic (test_analysis.TestAnalysis.test_nominal_aperture_diagnostic) ... WARNING: FITSFixedWarning: 'datfix' made the change 'Set MJD-OBS to 61337.085544 from DATE-OBS.
+Set MJD-END to 61337.088113 from DATE-END'. [astropy.wcs.wcs]
+ok
+test_uniform_image_aperture (test_analysis.TestAnalysis.test_uniform_image_aperture) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.161s
+
+OK

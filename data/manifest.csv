@@ -1,0 +1,8 @@
+file,role,filter,exptime_s,sumexp_s,combine_method,observation_date,sha256
+observations/M77_B_000.fits,individual calibrated exposure,B,146.67,,,2026-10-23T08:31:47,bd2ccf132e1f0bc6ca3e3349819661197c61d891fdbcd49f4fe67899321df113
+observations/M77_B_001.fits,individual calibrated exposure,B,146.67,,,2026-10-24T02:00:41,201bc4d50ce238305b4ed9bb202b847ea7d770ca9ab6615b4f59d4d0458db2c0
+observations/M77_R_002.fits,individual calibrated exposure,R,110.0,,,2026-10-24T02:03:11,d39ceed54cab397798e5a24c7f73a8a6b652894442d8de457cdf2d12d51683cf
+observations/M77_R_003.fits,individual calibrated exposure,R,110.0,,,2026-10-24T02:05:03,3e86f0011eebb7453c6d952d110b827faa7e258dfbf6db47820ec5a61bfe367b
+stacks/M77_KIS_2_14567397_B_000_stack.fits,mean stack,B,146.67,293.34,AVERAGE,2026-10-23T08:31:47,691d588ad0f5f982e4af9d33acd914bd97bdba479861a9f39edbd8c109982469
+stacks/M77_KIS_2_14567397_R_000_stack.fits,mean stack,R,110.0,220.0,AVERAGE,2026-10-24T02:03:11,b93cee64c559154f4e393d3ebba9456cc1e06092590f3c8196f42b782f7f6556
+photometry.csv,original photometry export,,,,,,01e04d30186908ed9ef29ed8da5bb6ed88861421e3e7d1ee6bd93aa72eae4633
